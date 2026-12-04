@@ -12,4 +12,4 @@
 (part-1 "roygbv")
 (part-1 "vbgyor")
 (part-1 "vvvvvv")
-(part-1 (slurp "./input")) ;; 3856
+(part-1 (slurp "src/day02/input")) ;; 3856

@@ -12,10 +12,7 @@ NB. Marche sans modification avec des "strings"
 
 pattern =: 'roygbv'
 
-NB. Pour soustraire 2 à 2, on utilise 2 -~/\ (Infix dans le glossaire J)
 NB. -~/ correspond à un verbe qui transforme a b en b - a (~ = Swap)
-2 -~/\ pattern i. 'r', 'obbvb'
-
 NB. Si on ramène tout au modulo 6, on est bon hormis les 0 qui devraient être des 6.
 6| 2 -~/\ pattern i. 'r', 'obbvb'
 NB. On tente un 1 + (mod n-1 6)
